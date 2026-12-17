@@ -2,6 +2,17 @@
 
 A modular, lightweight full-stack URL shortener built with **FastAPI**, **SQLite**, an in-memory **`OrderedDict` LRU Cache**, and a **Vite React + TypeScript** frontend.
 
+## Live Demo
+
+- **Frontend (Vercel):** https://url-shortener-nu-green.vercel.app/
+- **Backend API & Docs (Render Docker):** https://url-shortener-api-b5vx.onrender.com/docs *(note: Render's free tier may take ~30–50s to wake on the first request after inactivity)*
+
+## Screenshots
+
+![Live URL Shortener & Click Analytics UI](docs/app-live.png)
+
+![Render Docker Deployment](docs/render-deploy.png)
+
 ---
 
 ## Project Structure
@@ -22,6 +33,9 @@ url-shortener/
 │   └── vite.config.ts
 ├── tests/
 │   └── test_main.py          # Pytest integration suite using FastAPI TestClient
+├── docs/
+│   ├── app-live.png          # Live Vercel UI + Render click analytics screenshot
+│   └── render-deploy.png     # Render Docker deployment screenshot
 ├── .github/workflows/
 │   └── ci.yml                # CI pipeline running pytest and docker build
 ├── Dockerfile                # Slim Python image serving Uvicorn on port 8000
